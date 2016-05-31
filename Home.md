@@ -1,4 +1,4 @@
-# HMMER development 
+
 
 * __[Git workflow](Git workflow):__
   How we work.
