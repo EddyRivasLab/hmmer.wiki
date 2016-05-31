@@ -1,5 +1,3 @@
-# **git workflow**
-
 HMMER has switched to using a popular git workflow that's often just called
 "git flow". Go read the [2010 blog post by Vincent
 Driessen](http://nvie.com/posts/a-successful-git-branching-model/)
