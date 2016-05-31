@@ -1,7 +1,7 @@
 H4 has a single executable, `hmmer`, which takes a `<command>` as its first option:
 
 ```bash
-   % hmmer <command> <options> [<args..>]
+   % hmmer <command> [<options>] [<args..>]
 ```
 
 The commands, and their HMMER3 analogs:
