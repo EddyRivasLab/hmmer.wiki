@@ -1,1 +1,1 @@
-* [HMMER4 map](HMMER4 map)
+* [The map to HMMER4](The map to HMMER4)
