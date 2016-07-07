@@ -102,10 +102,14 @@ package that's going to depend on them (HMMER 3.2.2):
    $ git checkout master
    $ git merge --no-ff release-0.2.4
    $ git tag -a 0.2.4
+   $ git push origin 0.2.4
    $ git tag -a hmmer-3.2.2
+   $ git push origin hmmer-3.2.2
      # this records that the hmmer 3.2.2 release depended on this Easel commit object
+   $ git push
    $ git checkout develop
    $ git merge --no-ff release-0.2.4
+   $ git push
    $ git branch -d release-0.2.4
 ```
 
