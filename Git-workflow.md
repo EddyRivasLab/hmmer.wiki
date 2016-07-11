@@ -111,6 +111,7 @@ package that's going to depend on them (HMMER 3.2.2):
    $ git merge --no-ff release-0.2.4
    $ git push
    $ git branch -d release-0.2.4
+   $ git push origin --delete release-0.2.4
 ```
 
 and do the equivalent in HMMER, for its release-3.2.2 (in the `h3-master`
