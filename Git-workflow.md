@@ -34,6 +34,7 @@ gets created), and delete your feature branch:
    $ git checkout h3-develop                     
    $ git merge --no-ff myfeature
    $ git branch -d myfeature
+   $ git push origin --delete myfeature
    $ git push origin h3-develop                  
 ```
 
