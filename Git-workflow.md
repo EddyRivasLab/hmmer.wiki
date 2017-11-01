@@ -92,6 +92,7 @@ Easel. Suppose HMMER is currently at 3.2.1, Easel is currently at
    $ git checkout -b release-0.2.4 develop
      # change version numbers to 0.2.4; also dates, copyrights
    $ git commit -a -m "Version number bumped to 0.2.4"
+   $ git push -u origin release-0.2.4
 ```
 
 then HMMER:
@@ -101,6 +102,7 @@ then HMMER:
    $ git checkout -b release-3.2.2 develop
      # Change version numbers to 3.2.2; also dates, copyrights
    $ git commit -a -m "Version number bumped to 3.2.2"
+   $ git push -u origin release-3.2.2
 ```
 
 Now you do your release testing, making any changes and commits you
